@@ -3,6 +3,8 @@ const PageModel = require( './PageModel.js' );
 const PreviewWidget = require( './PreviewWidget.js' );
 const SaveOptionsModel = require( './SaveOptionsModel.js' );
 
+const { fireHook, SAVED } = require( 'mediawiki.action.view.postEdit' );
+
 /**
  * Preforms actions that require controlling with the editing interface
  *
@@ -245,11 +247,13 @@ EditorController.prototype.save = function () {
 			if ( result && result.edit && result.edit.result ) {
 				this.pageModel.setInitialPageDataToCurrent();
 				this.pagelistModel.setPageStatus( this.pageModel.getPageStatus().status );
-				mw.config.set( 'wgPostEdit', 'saved' );
-				// The following messages are used here:
-				// * postedit-confirmation-published
-				// * postedit-confirmation-saved
-				mw.hook( 'postEdit' ).fire();
+
+				// T437414: Fire the postEdit hook using the fireHook() method for consistency and
+				// so that analytics instrumentation can record how edits are being made correctly.
+				fireHook( SAVED, {
+					editorName: 'edit_in_sequence'
+				} );
+
 				switch ( this.saveModel.getAfterSaveAction() ) {
 					case 'go-to-next':
 						this.pagelistModel.next();
