@@ -16,12 +16,25 @@
 #ca-proofreadPagePrevLink,
 #ca-proofreadPageNextLink,
 #ca-proofreadPageIndexLink {
+	&.icon {
+		// The icon is drawn with a mask, which also hides a border on the link,
+		// so the hover line goes on the list item instead.
+		&:hover {
+			box-shadow: inset 0 -@border-width-thick 0 0 @border-color-interactive;
+		}
+	}
+
 	&.icon a {
+		// The icon mixin makes the link only as tall as the icon, so these tabs sat
+		// lower than the other tabs. Give them the same height.
+		display: inline-flex;
+		vertical-align: baseline;
 		width: 26px;
+		height: auto;
+		min-height: @min-size-interactive-pointer;
 
 		&:hover {
 			text-decoration: none;
-			border-bottom: @border-width-thick @border-style-base @border-color-interactive;
 		}
 
 		span {
