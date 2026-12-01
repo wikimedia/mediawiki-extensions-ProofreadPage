@@ -146,7 +146,7 @@
 	"proofreadpage-preferences-showheaders-label": "Nimeruumis {{ns:page}} redigeerides näita päise- ja jalusevälja",
 	"proofreadpage-preferences-horizontal-layout-label": "Nimeruumis {{ns:page}} redigeerides kasuta rõhtpaigutust",
 	"proofreadpage-preferences-pagelist-use-visual-mode": "Kasuta leheküljeloendi muutmiseks uut katselist visuaalrežiimi",
-	"proofreadpage-preferences-zoom-factor-label": "Suumitegur kerimisel (1 ja 2 vahel, vaikimisi 1,2). Suurema väärtusega suumitakse sammu kohta rohkem.",
+	"proofreadpage-preferences-zoom-factor-label": "Suumitegur kerimisel (1 ja 2 vahel, vaikimisi 1,2, väärtus 1 lülitab kerimisel suumimise välja). Suurema väärtusega suumitakse sammu kohta rohkem.",
 	"proofreadpage-indexquality-alt": "Heaks kiidetud $1, tõendatud õigsusega $2 ja tõendamata õigsusega $3 {{PLURAL:$3|lehekülg|lehekülge}}",
 	"content-model-proofread-page": "Raamatu lehekülg",
 	"content-model-proofread-index": "Raamatu register",
