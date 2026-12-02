@@ -41,6 +41,7 @@
 	"proofreadpage_quality4_message": "ಈ ಪುಟವನ್ನು ಪ್ರಕಟಿಸಲಾಗಿದೆ",
 	"proofreadpage_index_status": "ಪರಿವಿಡಿ ಸ್ಥಿತಿ",
 	"proofreadpage_index_size": "ಪುಟಗಳ ಸಂಖ್ಯೆ",
+	"proofreadpage_specialpage_filterby_all": "ಎಲ್ಲಾ",
 	"proofreadpage_specialpage_label_key": "ಹುಡುಕು:",
 	"proofreadpage_specialpage_label_sortascending": "ಏರಿಕೆ ಕ್ರಮದಲ್ಲಿ ಜೋಡಿಸು",
 	"proofreadpage_index_listofpages": "ಪುಟಗಳ ಪಟ್ಟಿ",
@@ -58,5 +59,7 @@
 	"proofreadpage-pageinfo-status": "ಪರಿಶೀಲನೆಯ ಸ್ಥಿತಿ",
 	"proofreadpage-indexquality-alt": "$1 ಪ್ರಕಟಿಸಲಾದ {{PLURAL:$1|ಪುಟ|ಪುಟಗಳು}}, $2 ಕೇವಲ ಪರಿಶೀಲಿಸಲಾದ {{PLURAL:$2|ಪುಟ|ಪುಟಗಳು}} ಮತ್ತು $3 ಪರಿಶೀಲಿಸಲಾಗದ {{PLURAL:$3|ಪುಟ|ಪುಟಗಳು}}",
 	"content-model-proofread-page": "ಪುಸ್ತಕ ಪುಟ",
-	"proofreadpage-visualeditor-node-pages-inspector-tooltip": "ಪುಟಗಳು"
+	"proofreadpage-visualeditor-node-pages-inspector-tooltip": "ಪುಟಗಳು",
+	"proofreadpage-visualeditor-node-pages-inspector-indexselector-yes": "ಹೌದು",
+	"proofreadpage-visualeditor-node-pages-inspector-indexselector-no": "ಇಲ್ಲ"
 }
