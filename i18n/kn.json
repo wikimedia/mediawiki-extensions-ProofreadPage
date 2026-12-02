@@ -7,7 +7,8 @@
 			"Shettyhariprasad",
 			"VASANTH S.N.",
 			"~aanzx",
-			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ"
+			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ",
+			"Srf123"
 		]
 	},
 	"nstab-page": "ಪುಟ",
@@ -56,5 +57,6 @@
 	"proofreadpage-button-reset-zoom-label": "ಮೂಲ ಗಾತ್ರ",
 	"proofreadpage-pageinfo-status": "ಪರಿಶೀಲನೆಯ ಸ್ಥಿತಿ",
 	"proofreadpage-indexquality-alt": "$1 ಪ್ರಕಟಿಸಲಾದ {{PLURAL:$1|ಪುಟ|ಪುಟಗಳು}}, $2 ಕೇವಲ ಪರಿಶೀಲಿಸಲಾದ {{PLURAL:$2|ಪುಟ|ಪುಟಗಳು}} ಮತ್ತು $3 ಪರಿಶೀಲಿಸಲಾಗದ {{PLURAL:$3|ಪುಟ|ಪುಟಗಳು}}",
-	"content-model-proofread-page": "ಪುಸ್ತಕ ಪುಟ"
+	"content-model-proofread-page": "ಪುಸ್ತಕ ಪುಟ",
+	"proofreadpage-visualeditor-node-pages-inspector-tooltip": "ಪುಟಗಳು"
 }
