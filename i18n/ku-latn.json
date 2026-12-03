@@ -3,7 +3,8 @@
 		"authors": [
 			"Bikarhêner",
 			"George Animal",
-			"Ghybu"
+			"Ghybu",
+			"Guherto"
 		]
 	},
 	"nstab-page": "Rûpel",
@@ -16,8 +17,8 @@
 	"proofreadpage_quality1_message": "Ev rûpel nehate lêkolînkirin",
 	"proofreadpage_pages": "$2 {{PLURAL:$1|rûpel}}",
 	"proofreadpage-group-other": "Yê din",
-	"proofreadpage-button-zoom-in-label": "Nêzîk bike",
-	"proofreadpage-button-zoom-out-label": "Dûr bike",
+	"proofreadpage-button-zoom-in-label": "Rûpel mezin bike",
+	"proofreadpage-button-zoom-out-label": "Rûpel piçûk bike",
 	"proofreadpage-visualeditor-node-pages-inspector-tooltip": "Rûpel",
 	"proofreadpage-visualeditor-node-pages-inspector-indexselector-yes": "Erê",
 	"proofreadpage-visualeditor-node-pages-inspector-indexselector-no": "Na"

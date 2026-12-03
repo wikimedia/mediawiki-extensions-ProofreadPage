@@ -44,6 +44,7 @@
 	"proofreadpage_number_expected": "Błąd – oczekiwano liczby",
 	"proofreadpage_interval_too_large": "Błąd – zbyt duży odstęp",
 	"proofreadpage_invalid_interval": "Błąd – nieprawidłowy odstęp",
+	"proofreadpage_invalid_interval_category": "Strony indeksów zawierające tagi pagelist z niewłaściwymi zakresami",
 	"proofreadpage_nextpage": "Następna strona",
 	"proofreadpage_nextpage_label": "Przejdź do następnej strony",
 	"proofreadpage_prevpage": "Poprzednia strona",
