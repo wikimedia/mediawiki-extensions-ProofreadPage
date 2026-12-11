@@ -181,7 +181,7 @@
 	"proofreadpage-preferences-showheaders-label": "{{ns:page}} 이름공간에서 편집할 때 머리글 및 꼬리글 영역 보이기",
 	"proofreadpage-preferences-horizontal-layout-label": "{{ns:page}} 이름공간에서 편집할 때 수평 레이아웃 사용",
 	"proofreadpage-preferences-pagelist-use-visual-mode": "페이지 목록을 편집하려면 새로운 실험적 시각 모드를 사용하십시오",
-	"proofreadpage-preferences-zoom-factor-label": "스크롤 시 확대 배율 (1~2 사이, 기본값: 1.2). 높을수록 단계당 확대 배율이 높아집니다",
+	"proofreadpage-preferences-zoom-factor-label": "스크롤 시 확대 배율 (1~2 사이, 기본값: 1.2, 1은 스크롤 시 확대 기능 비활성화). 높을수록 단계당 확대 배율이 높아집니다",
 	"proofreadpage-preferences-show-dialog-before-every-save-label": "순서대로 편집 모드에서 저장할 때마다 매번 편집 요약 대화 상자를 보이기",
 	"proofreadpage-preferences-after-save-action-label": "순서대로 편집 모드를 이용하여 페이지를 저장한 이후에 이 작업을 수행",
 	"proofreadpage-indexquality-alt": "검증된 {{PLURAL:$1|페이지}} $1개, 교정된 {{PLURAL:$2|페이지}} $2개, 교정 안 된 {{PLURAL:$3|페이지}} $3개",
