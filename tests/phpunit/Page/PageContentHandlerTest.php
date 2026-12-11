@@ -521,6 +521,29 @@ class PageContentHandlerTest extends ProofreadPageTestCase {
 		);
 	}
 
+	public static function provideUseParsoid(): array {
+		return [
+			'legacy parser' => [ false ],
+			'Parsoid' => [ true ],
+		];
+	}
+
+	/**
+	 * @dataProvider provideUseParsoid
+	 */
+	public function testGetParserOutputHasOneWrapper( bool $useParsoid ) {
+		$parserOptions = ParserOptions::newFromAnon();
+		$parserOptions->setUseParsoid( $useParsoid );
+		$output = $this->getServiceContainer()->getContentRenderer()->getParserOutput(
+			self::buildPageContent( 'start', 'Test', '' ),
+			Title::makeTitle( self::getPageNamespaceId(), 'Test' ),
+			null,
+			$parserOptions
+		);
+		$html = $output->runOutputPipeline( $parserOptions, [] )->getContentHolderText();
+		$this->assertSame( 1, substr_count( $html, 'mw-parser-output' ), $html );
+	}
+
 	public static function getParserOutputRedirectHtmlProvider(): array {
 		return [
 			[

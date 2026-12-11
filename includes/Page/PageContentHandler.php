@@ -593,8 +593,13 @@ class PageContentHandler extends TextContentHandler {
 		if ( $content->getLevel()->getLevel() === PageLevel::WITHOUT_TEXT ) {
 			$parserOutput->setPageProperty( 'expectshortpage', 'true' );
 		}
+		// The page view wraps the whole output in its own .mw-parser-output div,
+		// so do not add a second one inside .pagetext (T347670)
 		$poText = $parserOutput
-			->runOutputPipeline( $cpoParams->getParserOptions(), [ 'enableSectionEditLinks' => false ] )
+			->runOutputPipeline( $cpoParams->getParserOptions(), [
+				'enableSectionEditLinks' => false,
+				'unwrap' => true,
+			] )
 			->getContentHolderText();
 
 		// html container
