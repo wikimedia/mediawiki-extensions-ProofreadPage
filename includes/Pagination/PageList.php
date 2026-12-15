@@ -52,6 +52,8 @@ class PageList {
 		$isEmpty = false;
 		$isRecto = true;
 
+		// Find the offset first, so that the folio numbers below use it even when
+		// the start number comes after the range in the tag (T360211)
 		foreach ( $this->params as $num => $parameters ) {
 			if ( is_numeric( $num ) && $num <= $pageNumber ) {
 				$params = explode( ';', $parameters );
@@ -61,7 +63,9 @@ class PageList {
 					}
 				}
 			}
+		}
 
+		foreach ( $this->params as $num => $parameters ) {
 			if ( $this->numberInRange( $num, $pageNumber ) ) {
 				$params = explode( ';', $parameters );
 				foreach ( $params as $param ) {

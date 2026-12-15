@@ -82,6 +82,17 @@ class PageListTest extends ProofreadPageTestCase {
 				[ '7' => '2', '7to10' => 'folio' ],
 				9
 			],
+			// T360211: the start number may come after the folio range
+			[
+				new PageNumber( '3', PageNumber::DISPLAY_FOLIO, false, true ),
+				[ '7to10' => 'folio', '7' => '2' ],
+				9
+			],
+			[
+				new PageNumber( '1', PageNumber::DISPLAY_FOLIO, false, false ),
+				[ '1to12' => '-', '3' => 'Portada', '5to12' => '—', '13to309' => 'folio', '13' => '1' ],
+				14
+			],
 			[
 				new PageNumber( '7', PageNumber::DISPLAY_FOLIO, false, true ),
 				[ '7' => 'folio' ],
