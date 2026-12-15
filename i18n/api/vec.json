@@ -1,13 +1,35 @@
 {
 	"@metadata": {
 		"authors": [
-			"Candalua"
+			"Candalua",
+			"Vajotwo"
 		]
 	},
+	"apihelp-query+imageforpage-summary": "El prerenderiza e el fornise i URL a łe imàjini par na data pàjina inte el namespace «Page:».",
+	"apihelp-query+imageforpage-param-prop": "Cuałe tipi de imàjini o proprietà de imàjini tornar par na data pàjina inte el namespace «Page:».",
+	"apihelp-query+imageforpage-paramvalue-prop-filename": "Torna el nome de file asoçià a ła pàjina interogà",
+	"apihelp-query+imageforpage-paramvalue-prop-size": "Torna ła dimension de l’imàjine asoçià a ła pàjina interogà",
+	"apihelp-query+imageforpage-paramvalue-prop-fullsize": "Torna l’URL de l’imàjine a dimension conpleta asoçià a ła pàjina interogà",
+	"apihelp-query+imageforpage-paramvalue-prop-responsiveimages": "Torna un elenco coi URL de łe imàjini a 1x, 1,5x e 2x de l’imàjine a dimension conpleta asoçià a ła pàjina interogà",
+	"apierror-proofreadpage-invalidindex": "Tìtoło de ìndize mìa vàłido «$1».",
+	"apihelp-query+defaultcontentforpage-summary": "El fornise el contegnùo predefinìo par na data pàjina inte el namespace «Page:».\n\nEl contegnùo predefinìo el xe wikitesto grezo (el połe includar tag HTML grezi da strati de testo de łibri mìa afidàbiłi). No dopararlo in HTML sensa codìfega de escape o anàłezi!",
 	"apihelp-query+proofread-summary": "El te dà le informasion sul stato de riletura de le pagine fornìe.",
 	"apihelp-query+proofread-example-1": "Ritorna el stato de rilettura par le pagine nel namespace 250",
 	"apihelp-query+proofreadinfo-summary": "El te dà le informasion su la configurasion de l'estension ProofreadPage.",
-	"apihelp-query+proofreadinfo-param-prop": "Che proprietà de coresion otegner:\n;namespaces: informasion sui namespace \"{{ns:Page}}\" e \"{{ns:Index}}\".\n;qualitylevels: elenco dei livèi de qualità de coresion.",
+	"apihelp-query+proofreadinfo-param-prop": "Cuałe proprietà de revizion recuperar:",
+	"apihelp-query+proofreadinfo-paramvalue-prop-namespaces": "Informasion sui namespace «{{ns:Page}}» e «{{ns:Index}}».",
+	"apihelp-query+proofreadinfo-paramvalue-prop-qualitylevels": "Elenco dei łivełi de cuałità de revizion.",
 	"apihelp-query+proofreadinfo-example-1": "Dar indrio l'informasion de default",
-	"apihelp-query+proofreadinfo-example-3": "Ritorna informasion sul namespace"
+	"apihelp-query+proofreadinfo-example-3": "Ritorna informasion sul namespace",
+	"apihelp-query+proofreadpagesinindex-summary": "Ełenca łe pàjine de un dato ìndize",
+	"apihelp-query+proofreadpagesinindex-param-limit": "Łimita el nùmaro de pàjine da tornar",
+	"apihelp-query+proofreadpagesinindex-param-pageid": "L’ID de ła pàjina Ìndize de cui recuperar łe pàjine",
+	"apihelp-query+proofreadpagesinindex-param-prop": "Cuałe proprietà recuperar par ogni pàjina",
+	"apihelp-query+proofreadpagesinindex-paramvalue-prop-ids": "Torna l’ID de ogni pàjina łigà a ła pàjina de l’ìndize",
+	"apihelp-query+proofreadpagesinindex-paramvalue-prop-title": "Torna el tìtoło de ogni pàjina łigà a ła pàjina de l’ìndize",
+	"apihelp-query+proofreadpagesinindex-paramvalue-prop-pageid": "Torna l’ID de ogni pàjina łigà a ła pàjina de l’ìndize",
+	"apihelp-query+proofreadpagesinindex-paramvalue-prop-formattedpagenumber": "Torna i nùmari de pàjina formatà de ogni pàjina łigà a ła pàjina de l’ìndize",
+	"apihelp-query+proofreadpagesinindex-paramvalue-prop-formattedpagenumber-deprecated": "Torna i nùmari de pàjina formatà de ogni pàjina łigà a ła pàjina de l’ìndize. Deprecà: dòpara «formattedpagenumber» al so posto.",
+	"apihelp-query+proofreadpagesinindex-param-title": "El tìtoło de ła pàjina Ìndize de cui recuperar łe pàjine",
+	"apihelp-query+proofreadpagesinindex-example-1": "Torna łe informasion predefinìe"
 }
