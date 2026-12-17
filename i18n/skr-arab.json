@@ -1,7 +1,8 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"nstab-page": "ورقہ",
@@ -69,6 +70,11 @@
 	"proofreadpage-pagelist-scan-number": "سکین نمبر: $1",
 	"proofreadpage-pagelist-dialog-help-invisible-label": "مدد",
 	"proofreadpage-pagelist-dialog-visual-page-number-type-input-label": "ورقہ نمبر قسم:",
+	"proofreadpage-preferences-showheaders-label": "{{ns:page}} ناں تھاں وچ ترمیم کریندے ویلے سرخی تے فوٹر خانے ݙکھاؤ",
+	"proofreadpage-preferences-horizontal-layout-label": "{{ns:page}} ناں تھاں وچ ترمیم کریندے ویلے افقی خاکہ ورتو",
+	"proofreadpage-preferences-pagelist-use-visual-mode": "ورقہ تندیر ترمیم کرݨ کیتے نواں تجرباتی بصری موڈ ورتو",
+	"proofreadpage-preferences-show-dialog-before-every-save-label": "ہر واری جݙاں {{GENDER:|تُساں}} EditInSequence موڈ وچ ورقہ محفوظ کرو، ترمیم خلاصہ ڈائیلاگ ݙکھاؤ",
+	"proofreadpage-preferences-after-save-action-label": "EditInSequence موڈ ورت تے ورقہ محفوظ کرݨ دے بعد ایہ عمل کرو",
 	"content-model-proofread-page": "کتاب ورقہ",
 	"content-model-proofread-index": "کتاب فہرست",
 	"proofreadpage-visualeditor-node-pages-inspector-title": "ورقہ چݨݨ",
@@ -76,6 +82,7 @@
 	"proofreadpage-visualeditor-node-pages-inspector-indexselector-yes": "جیا",
 	"proofreadpage-visualeditor-node-pages-inspector-indexselector-no": "کو",
 	"proofreadpage-index-field-category-label": "ونکیاں",
+	"proofreadpage-index-edit-category-help": "ونکیاں Category: اڳواڑ بغیر لکھیاں ویندیاں ہن تے پائپ \"|\" حرف نال جدا کیتیاں ویندیاں ہن۔",
 	"tag-proofreadpage-quality0": "لکھت بغیر",
 	"tag-proofreadpage-quality2": "رپھڑی",
 	"tag-proofreadpage-quality3": "پروف پڑھݨ",
