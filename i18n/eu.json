@@ -2,6 +2,7 @@
 	"@metadata": {
 		"authors": [
 			"An13sa",
+			"DavidLi",
 			"Joxemai",
 			"Reedy",
 			"Sator",
@@ -51,9 +52,9 @@
 	"proofreadpage_quality4_summary": "Balioztatua.",
 	"proofreadpage_quality0_message": "Orri honek ez du berrikuspen beharrik",
 	"proofreadpage_quality1_message": "Orri hau berrikusi gabe dago",
-	"proofreadpage_quality2_message": "Arazo bat gertatu da orria hau berrikusterakoan",
+	"proofreadpage_quality2_message": "Oraindik arazoak izan ditzake",
 	"proofreadpage_quality3_message": "Orri hau berrikusia izan da",
-	"proofreadpage_quality4_message": "Orri hau balidatu da",
+	"proofreadpage_quality4_message": "Transkripzioa balidatua",
 	"proofreadpage_index_status": "Aurkibidearen egoera",
 	"proofreadpage_index_size": "Orrialde kopurua",
 	"proofreadpage_pages_to_validate": "Berrikusi behar diren orrialde kopurua",

@@ -157,7 +157,7 @@
 	"proofreadpage-preferences-showheaders-label": "{{ns:page}}名前空間で編集するときにヘッダー欄とフッター欄を表示する",
 	"proofreadpage-preferences-horizontal-layout-label": "{{ns:page}}名前空間で編集するときに水平レイアウトを使用する",
 	"proofreadpage-preferences-pagelist-use-visual-mode": "新しい試験的ビジュアルモードを使用して、ページリストを編集",
-	"proofreadpage-preferences-zoom-factor-label": "スクロール時のズーム倍率(1～2、既定:1.2)。高くすると1ステップあたりのズーム量が増えます",
+	"proofreadpage-preferences-zoom-factor-label": "スクロール時のズーム倍率 (1～2、既定: 1.2、1 にするとスクロールによるズームが無効になります)。値を大きくすると、1 ステップあたりのズーム量が増えます。",
 	"proofreadpage-indexquality-alt": "$1{{PLURAL:$1|ページ}}分は検証済、$2{{PLURAL:$2|ページ}}分は校正のみ完了、$3{{PLURAL:$3|ページ}}分は未校正です",
 	"content-model-proofread-page": "書籍のページ",
 	"content-model-proofread-index": "書籍の目録",
