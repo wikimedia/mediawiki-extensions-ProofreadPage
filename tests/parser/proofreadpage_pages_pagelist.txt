@@ -983,6 +983,39 @@ djvu
 !! end
 
 !! test
+pages: with file: include with a line break
+!! options
+djvu
+!! wikitext
+{{#tag:pages||index=LoremIpsum.djvu|include=1-2,
+4}}
+!! html/php
+<div class="prp-pages-output" lang="en">
+<p><span><a href="/wiki/Page:LoremIpsum.djvu/1" class="prp-pagequality-1" title="Page:LoremIpsum.djvu/1">i</a> (q-1)</span>Page 1&#32;<span><a href="/wiki/Page:LoremIpsum.djvu/2" class="prp-pagequality-1" title="Page:LoremIpsum.djvu/2">II</a> (q-1)</span>
+</p><p>Page 2&#32;<span><a href="/wiki/Page:LoremIpsum.djvu/4" class="prp-pagequality-1" title="Page:LoremIpsum.djvu/4">2</a> (q-1)</span>Page 4&#32;
+</p>
+</div>
+!! end
+
+!! test
+pages: with file: exclude with a tab
+!! options
+djvu
+parsoid={"modes":["wt2html","html2html"]}
+!! wikitext
+<pages index="LoremIpsum.djvu" from="3" exclude="1,	4" />
+!! html/php
+<div class="prp-pages-output" lang="en">
+<p><span><a href="/wiki/Page:LoremIpsum.djvu/3" class="prp-pagequality-1" title="Page:LoremIpsum.djvu/3">1</a> (q-1)</span>Page 3&#32;<span><a href="/index.php?title=Page:LoremIpsum.djvu/5&amp;action=edit&amp;redlink=1" class="new" title="Page:LoremIpsum.djvu/5 (page does not exist)">3</a> (q-noquality)</span><a href="/index.php?title=Page:LoremIpsum.djvu/5&amp;action=edit&amp;redlink=1" class="new" title="Page:LoremIpsum.djvu/5 (page does not exist)">Page:LoremIpsum.djvu/5</a>&#32;
+</p>
+</div>
+!! html/parsoid
+<div class="prp-pages-output" lang="en" typeof="mw:Extension/pages" about="#mwt5" data-parsoid='{"stx":"html"}' data-mw='{"name":"pages","attrs":{"index":"LoremIpsum.djvu","from":"3","exclude":"1, 4"}}'>
+    <p><span data-parsoid='{"stx":"html"}'><a rel="mw:WikiLink" href="./Page:LoremIpsum.djvu/3" title="Page:LoremIpsum.djvu/3" about="#mwt1" typeof="mw:Transclusion" class="prp-pagequality-1" data-parsoid='{"stx":"piped","a":{"href":"./Page:LoremIpsum.djvu/3"},"sa":{"href":"Page:LoremIpsum.djvu/3"},"pi":[[{"k":"page","named":true},{"k":"num","named":true},{"k":"formatted","named":true},{"k":"quality","named":true}]]}' data-mw='{"parts":[{"template":{"target":{"wt":":MediaWiki:Proofreadpage_pagenum_template","href":"./MediaWiki:Proofreadpage_pagenum_template"},"params":{"page":{"wt":"Page:LoremIpsum.djvu/3"},"num":{"wt":"1"},"formatted":{"wt":"1"},"quality":{"wt":"1"}},"i":0}}]}'>1</a><span about="#mwt1"> (q-1)</span></span><span about="#mwt2" typeof="mw:Transclusion" data-parsoid='{"pi":[[]]}' data-mw='{"parts":[{"template":{"target":{"wt":":Page:LoremIpsum.djvu/3","href":"./Page:LoremIpsum.djvu/3"},"params":{},"i":0}}]}'>Page 3</span> <span data-parsoid='{"stx":"html"}'><a rel="mw:WikiLink" href="./Page:LoremIpsum.djvu/5?action=edit&amp;redlink=1" title="Page:LoremIpsum.djvu/5" about="#mwt3" typeof="mw:Transclusion mw:LocalizedAttrs" class="new" data-parsoid='{"stx":"piped","a":{"href":"./Page:LoremIpsum.djvu/5"},"sa":{"href":"Page:LoremIpsum.djvu/5"},"pi":[[{"k":"page","named":true},{"k":"num","named":true},{"k":"formatted","named":true},{"k":"quality","named":true}]]}' data-mw='{"parts":[{"template":{"target":{"wt":":MediaWiki:Proofreadpage_pagenum_template","href":"./MediaWiki:Proofreadpage_pagenum_template"},"params":{"page":{"wt":"Page:LoremIpsum.djvu/5"},"num":{"wt":"3"},"formatted":{"wt":"3"},"quality":{"wt":""}},"i":0}}]}' data-mw-i18n='{"title":{"lang":"x-page","key":"red-link-title","params":["Page:LoremIpsum.djvu/5"]}}'>3</a><span about="#mwt3"> (q-noquality)</span></span><a rel="mw:WikiLink" href="./Page:LoremIpsum.djvu/5?action=edit&amp;redlink=1" title="Page:LoremIpsum.djvu/5" about="#mwt4" typeof="mw:Transclusion mw:LocalizedAttrs" class="new" data-parsoid='{"stx":"simple","a":{"href":"./Page:LoremIpsum.djvu/5"},"sa":{"href":":Page:LoremIpsum.djvu/5"},"pi":[[]]}' data-mw='{"parts":[{"template":{"target":{"wt":":Page:LoremIpsum.djvu/5","href":"./Page:LoremIpsum.djvu/5"},"params":{},"i":0}}]}' data-mw-i18n='{"title":{"lang":"x-page","key":"red-link-title","params":["Page:LoremIpsum.djvu/5"]}}'>Page:LoremIpsum.djvu/5</a> </p>
+</div>
+!! end
+
+!! test
 pages: with file: invalid include (1)
 !! options
 djvu

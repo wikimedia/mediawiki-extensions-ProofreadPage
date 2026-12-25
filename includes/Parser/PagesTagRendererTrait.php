@@ -399,7 +399,7 @@ trait PagesTagRendererTrait {
 	 * @return int[]|null an array of pages, or null if the input does not comply to the syntax
 	 */
 	public function parseNumList( $input ) {
-		$input = str_replace( [ ' ', '\t', '\n' ], '', $input );
+		$input = preg_replace( '/\s+/', '', $input );
 		$list = explode( ',', $input );
 		$nums = [];
 		foreach ( $list as $item ) {
