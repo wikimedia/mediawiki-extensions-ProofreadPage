@@ -1,0 +1,34 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-query+imageforpage-summary": "\"Page:\" ناں دی جاہ وچ ݙتے گئے صفحے کیتے تصویراں پہلے توں پیش کر تے URLs ݙیندے۔",
+	"apihelp-query+imageforpage-param-prop": "\"Page:\" ناں دی جاہ وچ ݙتے گئے صفحے کیتے کہڑیاں تصویر قسم یا تصویر خصوصیات واپس کرݨیاں ہن۔",
+	"apihelp-query+imageforpage-paramvalue-prop-filename": "پچھے گئے صفحے نال جڑا فائل ناں واپس کرو",
+	"apihelp-query+imageforpage-paramvalue-prop-size": "پچھے گئے صفحے نال جڑی تصویر دا سائز واپس کرو",
+	"apihelp-query+imageforpage-paramvalue-prop-fullsize": "پچھے گئے صفحے نال جڑی مکمل سائز تصویر دا URL واپس کرو",
+	"apihelp-query+imageforpage-paramvalue-prop-responsiveimages": "مکمل سائز آلی تصویر نال جُڑیاں تصویراں دے URLاں آلی فہرست واپس کرو، 1x، 1.5x اتے 2x تے۔",
+	"apierror-proofreadpage-invalidindex": "غلط انڈیکس عنوان \"$1\"۔",
+	"apihelp-query+defaultcontentforpage-summary": "\"Page:\" نیم سپیس وچ ݙتے گئے صفحے کیتے ڈیفالٹ مواد فراہم کریندی ہے۔ ڈیفالٹ مواد خام وکی متن ہوندا ہے، جیندے وچ آخری مواد {{{}}} وچ ویڑھیا ہوندا ہے (یا صفحے دی پوزیشن تے منحصر ہک <noinclude> یا <includeonly> ٹیگ وچ)۔",
+	"apihelp-query+proofread-summary": "ݙتے گئے صفحیاں دی موجودہ پروف ریڈ حیثیت بارے معلومات واپس کریندے۔",
+	"apihelp-query+proofread-example-1": "ناں دی جاہ 250 وچ صفحیاں کیتے پروف ریڈ حیثیت واپس کرو",
+	"apihelp-query+proofreadinfo-summary": "ProofreadPage ایکسٹینشن دی ترتیب بارے معلومات واپس کرو۔",
+	"apihelp-query+proofreadinfo-param-prop": "کہڑیاں پروف ریڈ خصوصیات گھنݨیاں ہن:",
+	"apihelp-query+proofreadinfo-paramvalue-prop-namespaces": "\"{{ns:Page}}\" تے \"{{ns:Index}}\" ناں دی جاہواں بارے معلومات۔",
+	"apihelp-query+proofreadinfo-paramvalue-prop-qualitylevels": "پروف ریڈ معیار سطحاں دی فہرست۔",
+	"apihelp-query+proofreadinfo-example-1": "طے شدہ معلومات واپس کرو",
+	"apihelp-query+proofreadinfo-example-3": "ناں دی جاہ معلومات واپس کرو",
+	"apihelp-query+proofreadpagesinindex-summary": "ݙتے گئے انڈیکس وچ صفحے ڳݨو",
+	"apihelp-query+proofreadpagesinindex-param-limit": "کتنے صفحے واپس کیتے ویسن ایندی حد",
+	"apihelp-query+proofreadpagesinindex-param-pageid": "او انڈیکس صفحے دی صفحہ آئی ڈی جیندے کیتے صفحے گھنݨے ہن",
+	"apihelp-query+proofreadpagesinindex-param-prop": "ہر صفحے کیتے کہڑیاں خصوصیات گھنݨیاں ہن",
+	"apihelp-query+proofreadpagesinindex-paramvalue-prop-ids": "انڈیکس صفحے نال جڑے ہر صفحے دی صفحہ آئی ڈی واپس کرو",
+	"apihelp-query+proofreadpagesinindex-paramvalue-prop-title": "انڈیکس صفحے نال جڑے ہر صفحے دا صفحہ عنوان واپس کرو",
+	"apihelp-query+proofreadpagesinindex-paramvalue-prop-pageid": "انڈیکس صفحے نال جڑے ہر صفحے دی صفحہ آئی ڈی واپس کرو",
+	"apihelp-query+proofreadpagesinindex-paramvalue-prop-formattedpagenumber": "انڈیکس صفحے نال جڑے ہر صفحے دے فارمیٹ شدہ صفحہ نمبر واپس کرو",
+	"apihelp-query+proofreadpagesinindex-paramvalue-prop-formattedpagenumber-deprecated": "انڈیکس صفحے نال جُڑے ہر صفحے دے فارمیٹ کیتے گئے صفحہ نمبر واپس کرو۔ متروک ہے، \"formattedpages\" ورتو۔",
+	"apihelp-query+proofreadpagesinindex-param-title": "او انڈیکس صفحے دا عنوان جیندے کیتے صفحے گھنݨے ہن",
+	"apihelp-query+proofreadpagesinindex-example-1": "طے شدہ معلومات واپس کرو"
+}
