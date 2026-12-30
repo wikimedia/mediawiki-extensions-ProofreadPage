@@ -48,7 +48,7 @@ class ParserHelper {
 	/**
 	 * Fetches unparsed text of a template
 	 * @param Title $title
-	 * @see \Parser::fetchTemplateAndTitle()
+	 * @see Parser::fetchTemplateAndTitle()
 	 * @return array{0:string|false,1:Title}
 	 */
 	public function fetchTemplateTextAndTitle( Title $title ) {

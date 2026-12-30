@@ -3,9 +3,9 @@
 namespace ProofreadPage\Page;
 
 use InvalidArgumentException;
-use MediaWiki\Linker\LinkTarget;
 use MediaWiki\MediaWikiServices;
 use MediaWiki\Page\PageIdentity;
+use MediaWiki\Title\LinkTarget;
 use MediaWiki\Title\Title;
 
 /**
